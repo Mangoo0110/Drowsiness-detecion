@@ -7,6 +7,7 @@ import numpy as np
 from pygame import mixer
 import time
 import serial
+import utils.transport
 arduino= serial.Serial(port='COM10',baudrate=9600,timeout=.1)
 
 def safe():
